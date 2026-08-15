@@ -1,0 +1,43 @@
+{
+  "name": "Github规则更新",
+  "contributors": [],
+  "permissions": null,
+  "localizedNames": {
+    "it": "",
+    "de": "",
+    "ru": "",
+    "pt": "",
+    "zh": "",
+    "en": "",
+    "ja": "",
+    "es": "",
+    "fr": ""
+  },
+  "color": "rgba(0, 0, 0, 1.00)",
+  "version": "1.1.1",
+  "iconImage": "",
+  "intentInputTypes": [
+    "Text",
+    "URLs"
+  ],
+  "description": "直接在已有规则文件基础上，添加新规则",
+  "runInApp": false,
+  "localizedDescriptions": {
+    "de": "",
+    "pt": "",
+    "ru": "",
+    "zh": "",
+    "fr": "",
+    "it": "",
+    "ja": "",
+    "es": "",
+    "en": ""
+  },
+  "author": {
+    "email": null,
+    "homepage": null,
+    "name": "Lucasss1916"
+  },
+  "entry": "index.tsx",
+  "icon": "network"
+}
